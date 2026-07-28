@@ -1,0 +1,11 @@
+.env
+test*.py
+__pycache__/
+*.pyc
+.workbuddy/
+dist/
+*.spec
+build/
+docs/
+utils/sql*.py
+*config.py
